@@ -1,0 +1,21 @@
+{
+  "name": "mh-undercover-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Authoritative realtime backend for MH UNDERCOVER v1.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test --test-force-exit test/"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
